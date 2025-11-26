@@ -1,0 +1,37 @@
+[
+    {
+        "id": 2,
+        "name": "Moscow",
+        "country": "Russia",
+        "is_big": true,
+        "people_count": 5000000
+    },
+    {
+        "id": 3,
+        "name": "Piwotown",
+        "country": "Chehoslowakia",
+        "is_big": false,
+        "people_count": 3000
+    },
+    {
+        "id": 4,
+        "name": "Bangladesh",
+        "country": "India",
+        "is_big": true,
+        "people_count": 4000000000
+    },
+    {
+        "id": 5,
+        "name": "Ebengrad",
+        "country": "London",
+        "is_big": false,
+        "people_count": 30
+    },
+    {
+        "id": 6,
+        "name": "3434",
+        "country": "3434",
+        "people_count": 343,
+        "is_big": false
+    }
+]
