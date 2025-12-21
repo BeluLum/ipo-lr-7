@@ -1,5 +1,8 @@
+#Ермаченко Александра В5
 import json
 import sys
+ptint("start code...")
+
 result = False
 code = str(input("введите код квалификации: "))
 with open("dump.json", "r", encoding="utf-8") as file:
@@ -11,3 +14,5 @@ with open("dump.json", "r", encoding="utf-8") as file:
                 result = True
                     
 print("не найдено :( ") if result != True else sys.exit
+
+ptint("end code...")
