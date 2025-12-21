@@ -1,7 +1,9 @@
+#Ермаченко Александра В5
 import json
 import sys
 operations_counter = 0
 action_selection = 0
+ptint("start code...")
 
 with open("sities.json", 'r+', encoding="utf-8") as file:
     info = json.load(file)
@@ -66,6 +68,7 @@ with open("sities.json", 'r+', encoding="utf-8") as file:
                     action_selection = 0
                     operations_counter += 1
 print(f"Колличество проведенных операций: {operations_counter}")
+ptint("end code...")
 sys.exit()
 
 
